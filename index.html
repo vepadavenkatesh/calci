@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calci - Simple Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calculator">
+    <header>
+      <h1>Calci</h1>
+      <button id="history-toggle" class="history-button">Recent</button>
+    </header>
+
+    <section class="display-area">
+      <div id="expression" class="expression"></div>
+      <input id="display" type="text" value="0" readonly aria-label="Calculator display">
+    </section>
+
+    <section class="keys">
+      <button class="utility" data-action="clear">AC</button>
+      <button class="utility" data-action="backspace">DEL</button>
+      <button class="utility" data-action="percent">%</button>
+      <button class="operator" data-operator="/">÷</button>
+
+      <button data-number="7">7</button>
+      <button data-number="8">8</button>
+      <button data-number="9">9</button>
+      <button class="operator" data-operator="*">×</button>
+
+      <button data-number="4">4</button>
+      <button data-number="5">5</button>
+      <button data-number="6">6</button>
+      <button class="operator" data-operator="-">−</button>
+
+      <button data-number="1">1</button>
+      <button data-number="2">2</button>
+      <button data-number="3">3</button>
+      <button class="operator" data-operator="+">+</button>
+
+      <button class="utility" data-action="sign">+/−</button>
+      <button data-number="0">0</button>
+      <button data-action="decimal">.</button>
+      <button class="equals" data-action="equals">=</button>
+
+      <button class="utility extra" data-action="square">x²</button>
+      <button class="utility extra" data-action="sqrt">√x</button>
+    </section>
+
+    <section id="history-panel" class="history-panel hidden">
+      <div class="history-heading">
+        <h2>Recent transactions</h2>
+        <button id="clear-history" class="clear-history">Clear history</button>
+      </div>
+      <ul id="history-list"></ul>
+      <p id="empty-history">Your calculations will appear here.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

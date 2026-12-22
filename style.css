@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: #eef1f7;
+  font-family: Arial, sans-serif;
+  color: #202536;
+}
+
+.calculator {
+  width: 100%;
+  max-width: 360px;
+  padding: 22px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(30, 40, 70, 0.12);
+}
+
+header, .history-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.history-button, .clear-history {
+  border: 0;
+  background: #edf0fa;
+  color: #4254a5;
+  padding: 9px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.display-area {
+  margin: 22px 0 16px;
+  padding: 14px;
+  min-height: 95px;
+  background: #f5f6fa;
+  border-radius: 12px;
+  text-align: right;
+}
+
+.expression {
+  min-height: 22px;
+  color: #777f91;
+  font-size: 14px;
+}
+
+#display {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #202536;
+  text-align: right;
+  font-size: 34px;
+  font-weight: bold;
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.keys button {
+  min-height: 54px;
+  border: 0;
+  border-radius: 10px;
+  background: #f0f2f7;
+  color: #252b3b;
+  font-size: 19px;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.15s;
+}
+
+.keys button:hover {
+  background: #e1e5ef;
+}
+
+.keys button:active {
+  transform: scale(0.96);
+}
+
+.keys .operator {
+  background: #e8ecfb;
+  color: #4055b3;
+}
+
+.keys .utility {
+  background: #e9ebf0;
+  color: #50596c;
+}
+
+.keys .equals {
+  background: #4055b3;
+  color: white;
+}
+
+.keys .equals:hover {
+  background: #304493;
+}
+
+.keys .extra {
+  grid-column: span 2;
+}
+
+.history-panel {
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid #e7e9ef;
+}
+
+.history-heading h2 {
+  margin: 0;
+  font-size: 16px;
+}
+
+#history-list {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+#history-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid #f0f1f5;
+  font-size: 14px;
+}
+
+#history-list li span:last-child {
+  font-weight: bold;
+}
+
+#empty-history {
+  color: #858b99;
+  font-size: 13px;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 380px) {
+  .calculator {
+    padding: 16px;
+  }
+  .keys {
+    gap: 7px;
+  }
+}
