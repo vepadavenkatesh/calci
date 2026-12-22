@@ -10,6 +10,6 @@ I also implemented a transaction history feature using a JavaScript array, which
 
 Additionally, I included error handling for cases such as division by zero and keyboard support to make the application easier to use.
 
-Finally, I used Git for version control and GitHub to maintain and share the source code
+<!-- Finally, I used Git for version control and GitHub to maintain and share the source code -->
 
-![Calci Application Flow](images/calci application flow.png)
+![Calci Application Flow](images/calci-application-flow.png)
